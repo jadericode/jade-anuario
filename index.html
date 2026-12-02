@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jade Rico</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <div class="contenedor">
+    <header class="perfil">
+      <img src="recursos/fotos/perfil.jpeg" alt="Jade Rico" class="foto-perfil" />
+      <h1>Jade Rico</h1>
+      
+    </header>
+
+    <section class="historia">
+      <div class="texto">
+        <p>
+          Mi nombre completo es Jade de los Ángeles Rico Nava. Nací el 23 de julio de 2008 en Ciudad Ojeda, Estado Zulia, Venezuela. Soy hija única y mis padres se llaman Egleiny y Oscar. Emigré junto con mi familia el 20 de septiembre de 2019 hacia Bahía Blanca, Argentina, y llegamos el 28 de ese mismo mes.
+       </p>
+       <p>
+          Mi sueño es trabajar con mujeres embarazadas; aún no sé si seré médica obstetra o licenciada en obstetricia —antiguamente llamadas parteras—, pero tengo claro que quiero dedicarme a eso. Me gusta pasar tiempo con mis amigas y mi familia, y algún día tendré una perrita salchicha a la que llamaré Marta. También disfruto ir al gimnasio: me hace sentir fuerte y me ayuda a despejarme de mis obligaciones del día a día, además de que sé que a largo plazo va a tener muchos beneficios para mi salud.
+        </p>
+      </div>
+      <img src="recursos/fotos/historia1.jpeg" alt="Jade de chiquita" class="imagen-lateral" />
+    </section>
+
+
+    <section class="intereses">
+      <h2>Música que hoy escucho</h2>
+      <ol>
+        <li>Desde Cuando - Alejandro Sanz</li>
+        <li>Cuando nadie me ve - Alejandro Sanz</li>
+        <li>Cigarette smoke - Olivia Rodrigo</li>
+        <li>Burn - Ellie Goulding</li>
+        <li>Cuando tus ojos me miran - Franco de Vita</li>
+        <li>Vivo por lei - Marta Sanchez, Andrea Bocelli</li>
+      </ol>
+    </section>
+    <section class="intereses">
+      <h2>Mis peliculas y series que he mirado</h2>
+      <ol>
+        <li>Greys Anatomy </li>
+        <li>Dexter </li>
+        <li>Dexter: resureccion</li>
+        <li>Private Practice</li>
+        <li>The body</li>
+        <li>Enredados</li>
+        <li>La princesa y el sapo</li>
+      </ol>
+    </section>
+
+
+    <section class="podcast">
+      <h2>Les cuento una anecdota..</h2>
+      <audio controls>
+        <source src="recursos/audios/anecdota.ogg" type="audio/ogg" />
+           Tu navegador no soporta el audio.
+      </audio>
+    </section>
+
+    <!-- Sección Carrusel -->
+    <section class="momentos">
+      <h2>Mi recorrido hacia la escuela</h2>
+      <div class="carousel-fade">
+        <div class="slide active">
+         <img src="recursos/fotos/recorrido1.jpeg" alt="Punto 1 del recorrido">
+         <div class="caption">
+           <h3>Salida de casa</h3>
+            <p>Arrancando el camino hacia la escuela.</p>
+          </div>
+       </div>
+        <div class="slide">
+          <img src="recursos/fotos/recorrido2.jpeg" alt="Punto 2 del recorrido">
+          <div class="caption">
+           <h3>A mitad de camino</h3>
+            <p>Un punto clásico de todos los días.</p>
+          </div>
+       </div>
+       <div class="slide">
+         <img src="recursos/fotos/recorrido3.jpeg" alt="Punto 3 del recorrido">
+         <div class="caption">
+            <h3>Casi llegando</h3>
+           <p>A una cuadra de entrar.</p>
+          </div>
+       </div>
+        <div class="slide">
+          <img src="recursos/fotos/recorrido4.jpeg" alt="Punto 4 del recorrido">
+         <div class="caption">
+           <h3>Llegada a la escuela</h3>
+            <p>La puerta de entrada de todos los días.</p>
+         </div>
+        </div>
+       <button class="prev">❮</button>
+        <button class="next">❯</button>
+      </div>
+    </section>
+<!-- Sección de Pestañas (Tabs) -->
+<section class="trayectoria-tabs">
+  <div class="tab-buttons">
+    <button class="tab-btn active" onclick="abrirEtapa(event, 'jardin')">Jardín</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'primaria')">Primaria</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'ciclo-basico')">Ciclo Básico</button>
+    <button class="tab-btn" onclick="abrirEtapa(event, 'ciclo-superior')">Ciclo Superior</button>
+  </div>
+
+  <!-- Contenido Jardín -->
+  <div id="jardin" class="tab-content active">
+    <h3>Etapa: Jardín</h3>
+    <p>Recuerdo que el jardín quedaba enfrente de la casa de mi abuela; ella me llevaba y me buscaba, y luego pasaba la tarde en su casa jugando con mis primos muy contenta.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/jardin.jpeg" alt="Foto Jardín">
+    </div>
+  </div>
+
+  <!-- Contenido Primaria -->
+  <div id="primaria" class="tab-content">
+    <h3>Etapa: Primaria</h3>
+    <p>Recuerdo que en la primaria mi mamá trabajaba en la escuela de secretaria y todos los recreos iba a verla muy feliz. Incluso los días en los que no había clases yo quería acompañarla a su trabajo porque me parecía muy divertido pasar tiempo junto a ella y que me diera hojas y lapiceras para dibujar.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/prim.jpeg" alt="Foto Primaria">
+    </div>
+  </div>
+
+  <!-- Contenido Ciclo Básico -->
+  <div id="ciclo-basico" class="tab-content">
+    <h3>Etapa: Ciclo Básico</h3>
+    <p>En ciclo básico yo venía de otra escuela y me costó mucho la adaptación, pero hice una amiga y esa fue Sol, una de las mejores personas que he conocido nunca.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/cb.jpeg" alt="Foto Ciclo Básico">
+    </div>
+  </div>
+
+  <!-- Contenido Ciclo Superior -->
+  <div id="ciclo-superior" class="tab-content">
+    <h3>Etapa: Ciclo Superior</h3>
+    <p>En ciclo superior me siento muy contenta de las amistades que tengo, de los buenos momentos, de todas las risas, de todas las juntadas con mis amigos y todas esas salidas por todo y por nada con Maca 😁.</p>
+    <div class="galeria-etapa">
+      <img src="recursos/fotos/cs1.jpeg" alt="Foto Ciclo Superior 1">
+      <img src="recursos/fotos/cs2.jpeg" alt="Foto Ciclo Superior 2">
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- SECCIÓN: ACORDEÓN DE PREGUNTAS -->
+    <section class="preguntas">
+      <h2>Respondiendo.. </h2>
+
+      <div class="acordeon">
+       <button class="acordeon-btn">¿Qué aprendiste este año?</button>
+        <div class="acordeon-contenido">
+         <p>Aprendí a no bajar los brazos cuando las cosas se complican y a apoyarme en mis amigas. También aprendí que con constancia y esfuerzo podés lograr lo que sea.</p>
+       </div>
+
+        <button class="acordeon-btn">¿Qué consejo le darías a los que vienen?</button>
+        <div class="acordeon-contenido">
+          <p>Que no dejen todo para último momento, pero que tampoco se frustren por una mala nota. Disfruten cada momento porque el tiempo pasa muy rápido.</p>
+       </div>
+
+        <button class="acordeon-btn">¿Qué vas a extrañar más?</button>
+       <div class="acordeon-contenido">
+          <p>Lo que más voy a extrañar es la rutina de ver a mis amigos todos los días, las risas, las charlas y los momentos compartidos.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Cómo te ves en 10 años?</button>
+        <div class="acordeon-contenido">
+          <p>En 10 años me veo ya recibida, trabajando en el área de obstetricia y viviendo en un departamento con mi perra Marta.</p>
+       </div>
+
+        <button class="acordeon-btn">¿Estás satisfecha con la escuela? ¿Cumpliste lo que esperabas?</button>
+        <div class="acordeon-contenido">
+          <p>Estoy satisfecha con la escuela porque conocí a gente maravillosa. En cuanto a la orientación, creo que hice una mala elección, pero tampoco me arrepiento.</p>
+        </div>
+
+        <button class="acordeon-btn">¿Estás orgullosa de tu trayectoria?</button>
+        <div class="acordeon-contenido">
+          <p>Sí, me siento muy orgullosa de mí misma.</p>
+       </div>
+      </div>
+    </section>
+
+    <a href="../../index.html" class="volver">⬅ Volver al anuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
